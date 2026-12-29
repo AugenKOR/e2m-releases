@@ -25,7 +25,7 @@
 
 ## 이그렛 2 미니 설치 방법
 
-작업 전 본체의 정식 펌웨어를 1.2.2 V로 다운드레이드 해주시기 바랍니다!!!
+작업 전 본체의 정식 펌웨어를 1.2.2 V로 다운드레이드 해주시기 바랍니다!!! - 무적풍화륜 소통카페 **별빛샤인**님 감사합니다!
 
 **다운로드 : https://www.taito.co.jp/Content/docs/update/firmware_ver1.2.2_EN.zip
 정식 펌웨어 적용 방법 : https://www.taito.co.jp/en/egret2mini/support/update**
@@ -46,7 +46,7 @@ https://github.com/TeamShinkansen/libwdi/releases/download/classic_driver_1/clas
 
 6.기기가 인식이 되면 다시 아무키나 누르라는 메시지가 나오는데 누르면 설치가 진행되고 전원이 재부팅됩니다.
 
-7.펌웨어를 다운 받고 balenaEtcher같은 파티션 이미지 툴로 SD카드에 구워주세요.
+7.[펌웨어를 다운 받고](https://github.com/AugenKOR/e2m-releases/releases) balenaEtcher같은 파티션 이미지 툴로 SD카드에 구워주세요.
 
 8.이제 SD를 E2M에 삽입하고, 첫 설정을 진행합니다.
 
@@ -63,7 +63,7 @@ https://github.com/TeamShinkansen/libwdi/releases/download/classic_driver_1/clas
 
 3.classic_driver.exe설치 해주세요.
 
-4.펌웨어를 다운 받고 balenaEtcher같은 파티션 이미지 툴로 USB메모리에 구워주세요.
+4.[펌웨어를 다운 받고](https://github.com/AugenKOR/e2m-releases/releases) balenaEtcher같은 파티션 이미지 툴로 USB메모리에 구워주세요.
 
 5.2P포트에 이미지가 입힌 USB를 꼽아줍니다
 
@@ -84,7 +84,7 @@ https://github.com/TeamShinkansen/libwdi/releases/download/classic_driver_1/clas
 
 3.classic_driver.exe설치 해주세요.
 
-4.펌웨어를 다운 받고 balenaEtcher같은 파티션 이미지 툴로 USB메모리에 구워주세요.
+4.[펌웨어를 다운 받고](https://github.com/AugenKOR/e2m-releases/releases) balenaEtcher같은 파티션 이미지 툴로 USB메모리에 구워주세요.
 
 5.2P포트에 이미지가 입힌 USB를 꼽아줍니다
 
@@ -99,19 +99,49 @@ Zadig(https://zadig.akeo.ie)으로 USB ID 1F3A:EFE8 장치에 WinUSB 드라이�
 
 ## A12,A13(RK3128) 설치 방법
 
--작성 중-
+1.[펌웨어를 다운 받고](https://github.com/AugenKOR/e2m-releases/releases) balenaEtcher같은 파티션 이미지 툴로 SD카드에 구워주세요.
+
+2.SD를 A12,A13에 삽입하고, 첫 설정을 진행합니다.
+
 
 ## R36S,오드로이드 고 시리즈(RK3326) 설치 방법 
 
--작성 중-
+1.[펌웨어를 다운 받고](https://github.com/AugenKOR/e2m-releases/releases) balenaEtcher같은 파티션 이미지 툴로 SD카드에 구워주세요.
+
+2.SD를 R36S,오드로이드 고 시리즈에 삽입하고, 첫 설정을 진행합니다.
+
 
 ## RG XX시리즈(H700) 설치 방법 
 
--작성 중-
+1.[펌웨어를 다운 받고](https://github.com/AugenKOR/e2m-releases/releases) balenaEtcher같은 파티션 이미지 툴로 SD카드에 구워주세요.
+
+2.SD를 RG XX시리즈에 삽입하고, 첫 설정을 진행합니다.
+
 
 ## RK3326,RK3566,H700 기기 설정방법(부팅 시 화면 깨짐시)
 
--작성 중-
+1.RK3326-boot.conf 혹은 h700-boot.conf를 메모장으로 불러옵니다
+
+2.내용을 확인 하시고 모델명을 확인 합니다.
+
+h700_model=[모델]
+
+혹은
+
+rk3326_model=[모델]
+
+[모델] 부분을 해당 기기의 모델명으로 수정합니다.
+
+2-2.그래도 깨진다면
+
+h700_panel=[설정값]
+
+혹은
+
+rk3326_panel=[설정값]
+
+[설정값] 부분을 변경해 봅시다!
+
 
 ## 조만간 지원 예정 기기
 
