@@ -142,6 +142,9 @@ rk3326_panel=[설정값]
 
 [설정값] 부분을 변경해 봅시다!
 
+**R36S는 워낙 파생기가 많은 기기입니다. 아래의 링크를 확인하셔서 보드를 먼저 확인해주세요!**
+https://handhelds.wiki/R36S_Clones
+
 
 ## RetroArch/기판 Port 전환 방법
 
