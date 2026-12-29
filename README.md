@@ -25,15 +25,77 @@
 
 ## 이그렛 2 미니 설치 방법
 
--작성 중-
+작업 전 본체의 정식 펌웨어를 1.2.2 V로 다운드레이드 해주시기 바랍니다!!!
+
+**다운로드 : https://www.taito.co.jp/Content/docs/update/firmware_ver1.2.2_EN.zip
+정식 펌웨어 적용 방법 : https://www.taito.co.jp/en/egret2mini/support/update**
+
+1.아래의 링크에서 [이그렛 2 미니 cfw 인스톨러](https://github.com/acm-cfw/acm-cfw.github.io/releases/download/e2m-alpha-v0.1/egret2-install_20221229.zip)를 다운 받습니다. (이미 바토세라 세팅 하셨다면 7번으로 건너뛰시면 됩니다!) 
+
+https://github.com/acm-cfw/acm-cfw.github.io/releases/download/e2m-alpha-v0.1/egret2-install_20221229.zip
+
+2.아래의 링크에서 [클레식 드라이버](https://github.com/TeamShinkansen/libwdi/releases/download/classic_driver_1/classic_driver.exe)를 다운 받습니다.
+
+https://github.com/TeamShinkansen/libwdi/releases/download/classic_driver_1/classic_driver.exe
+
+3.classic_driver.exe설치 해주세요.
+
+4.A to A케이블로 E2M 본체의 2P포트와 컴퓨터를 연결하고 e2m-backup-and-install.bat를 실행합니다.
+
+5.설명대로 아무키를 누르고 E2M의 전원을 켜줍니다.
+
+6.기기가 인식이 되면 다시 아무키나 누르라는 메시지가 나오는데 누르면 설치가 진행되고 전원이 재부팅됩니다.
+
+7.펌웨어를 다운 받고 balenaEtcher같은 파티션 이미지 툴로 SD카드에 구워주세요.
+
+8.이제 SD를 E2M에 삽입하고, 첫 설정을 진행합니다.
+
 
 ## 아스트로 시티 미니 설치 방법
 
--작성 중-
+1.아래의 링크에서 [ACM_installer.zip](https://github.com/AugenKOR/e2m-releases/releases/download/v1.19_2026122701/ACM_installer.zip)를 다운 받습니다
+
+https://github.com/AugenKOR/e2m-releases/releases/download/v1.19_2026122701/ACM_installer.zip
+
+2.아래의 링크에서 [클레식 드라이버](https://github.com/TeamShinkansen/libwdi/releases/download/classic_driver_1/classic_driver.exe)를 다운 받습니다.
+
+https://github.com/TeamShinkansen/libwdi/releases/download/classic_driver_1/classic_driver.exe
+
+3.classic_driver.exe설치 해주세요.
+
+4.펌웨어를 다운 받고 balenaEtcher같은 파티션 이미지 툴로 USB메모리에 구워주세요.
+
+5.2P포트에 이미지가 입힌 USB를 꼽아줍니다
+
+6.마이크로 5핀 to A케이블로 ACM의 전원과 컴퓨터를 연결하고 acm-install.bat를 실행합니다.
+
+7.설명대로 아무키를 누르고 ACM의 전원을 켜줍니다. 그럼 자동으로 인스톨을 진행하고, ACM화면에서 낸드플레시의 펌웨어를 백업하고 설치 작업을 수행합니다. 그리고 재부팅 되면 첫 설정을 진행합니다.
+
 
 ## 아스트로 시티 미니 V 설치 방법
 
--작성 중-
+1.아래의 링크에서 [ACM-V_installerr.zip](https://github.com/AugenKOR/e2m-releases/releases/download/v1.19_2026122701/ACM-V_installer.zip)를 다운 받습니다
+
+https://github.com/AugenKOR/e2m-releases/releases/download/v1.19_2026122701/ACM-V_installer.zip
+
+2.아래의 링크에서 클레식 드라이버를 다운 받습니다.
+
+https://github.com/TeamShinkansen/libwdi/releases/download/classic_driver_1/classic_driver.exe
+
+3.classic_driver.exe설치 해주세요.
+
+4.펌웨어를 다운 받고 balenaEtcher같은 파티션 이미지 툴로 USB메모리에 구워주세요.
+
+5.2P포트에 이미지가 입힌 USB를 꼽아줍니다
+
+6.마이크로 5핀 to A케이블로 ACM의 전원과 컴퓨터를 연결하고 acm-install.bat를 실행합니다.
+
+7.설명대로 아무키를 누르고 ACM의 전원을 켜줍니다. 그럼 자동으로 인스톨을 진행하고, ACM화면에서 낸드플레시의 펌웨어를 백업하고 설치 작업을 수행합니다. 그리고 재부팅 되면 첫 설정을 진행합니다.
+
+
+ ## "cannot open" 또는 "USB driver" 오류가 나오면
+Zadig(https://zadig.akeo.ie)으로 USB ID 1F3A:EFE8 장치에 WinUSB 드라이버를 한 번 설치하고 다시 하세요.
+
 
 ## A12,A13(RK3128) 설치 방법
 
